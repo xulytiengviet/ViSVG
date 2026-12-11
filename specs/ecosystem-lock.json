@@ -1,0 +1,61 @@
+{
+  "schema": "visvg.ecosystem-lock/1",
+  "reviewed": [
+    {
+      "repo": "CVNSS4.0",
+      "path": "assets/cvnss-converter.js",
+      "blob": "1d9d336bf19d8aa59807761cf02f99f35718748e",
+      "status": "existing exact mirror; retain attribution; distribution rights review"
+    },
+    {
+      "repo": "TinyKk",
+      "revision": "322d3dea0b97df5a0da448cdecf4a9a5ebca7b6c",
+      "path": "specs/unified-ecosystem.v1.json",
+      "blob": "b9c379fd5eff8ff7526a27cefa3df75915017f93",
+      "status": "contract only"
+    },
+    {
+      "repo": "Demand",
+      "revision": "97b92be76d901b6af797ba19b8bed44d856f7879",
+      "path": "site/trit.mjs",
+      "blob": "df23fe123a6e63a1b15d3704f0f6f4bc6903343f",
+      "status": "exact MIT module mirror"
+    },
+    {
+      "repo": "ViOS",
+      "path": "compatibility.json",
+      "blob": "b6f56bab3570062c0cc399e6bf93b230a40aadda",
+      "status": "trit ABI"
+    },
+    {
+      "repo": "B27",
+      "path": "FORMAT_SPEC.md",
+      "blob": "c5d25647013ac6b5f5169a3041d1feb6a17fbab5",
+      "status": "distinct compression formats; adapter pending"
+    },
+    {
+      "repo": "CVNSS4.0-CIR",
+      "path": "src/cir.mjs",
+      "blob": "683843b7276aca581795b6cf387033864b5e598e",
+      "status": "reference parity; license absent; no code copied"
+    },
+    {
+      "repo": "llmpdf",
+      "path": "docai/compiler.py",
+      "blob": "8a172f8eddb9a30ee1d86eb7655746127e376ccd",
+      "status": "adapter pending"
+    },
+    {
+      "repo": "vicore",
+      "path": "README.md",
+      "blob": "bf376b68c7e5003aedd0dd561cec339de4bd9fa6",
+      "status": "SDK discovery, no MCP registered"
+    },
+    {
+      "repo": "trit-engine",
+      "path": "README.md",
+      "blob": "190a87b08ea3a1ef764872ad4996316d9cc76037",
+      "status": "Orbiq GPU speech runtime; not shared pack5 implementation"
+    }
+  ]
+}

@@ -1,9 +1,25 @@
-# ViSVG — Vietnamese Reversible Symbolic Vector Graphics
-**Long Ngo · ViRA reference core v0.1.0 · MIT (original code)**
+# ViSVG — Universal Symbolic Information Infrastructure
+Long Ngo · CVNSS4.0 · Base27 · Trit · research preview v0.2.0
 
-CVNSS4.0 ↔ ViSVG-IR ↔ SVG carrier. Original bytes are authoritative; CVNSS4.0 projection serves AI/Agent. No LLM needed for inverse. No semantic bijection or compression claim.
+[Space IR Studio](space/index.html) · [ViRA v1 Studio](index.html) · [IR contract](specs/space-1.md) · [Ecosystem audit](specs/ecosystem-lock.json)
 
-## Run (Node 22+)
+Machine-to-machine: original bytes + CVNSS projection + typed domains. Human view: Quốc ngữ, static SVG projection, GeoJSON for verified GIS coordinates, optional device TTS. Universal *byte ingestion*, not universal semantic parsing. No AI in inverse, no training certification.
+
+Node 22+:
+```sh
+node test.mjs
+node space/test.mjs
+node space/cli.mjs ingest cqn text/plain input.txt ir.json
+node space/cli.mjs export svg ir.json view.svg
+node space/cli.mjs export geojson ir.json view.geojson
+node space/cli.mjs export agent ir.json agent.json
+node space/cli.mjs import svg view.svg restored.json
+node space/cli.mjs restore restored.json original.txt
+```
+Use modes opaque, cqn, cvn, cvss, json, geojson, svg. Serve via localhost/HTTPS. Browser GUI not independently verified. 8 MiB source, smaller SVG carrier cap; text projection <=16000 UTF-16 units per span; JSON 10000 nodes and depth 64; trit export <=64 KiB. JSON/GeoJSON carriers contain raw data; not anonymized, not encrypted. GeoJSON supports FeatureCollection Point/MultiPoint/LineString/null only, coordinates explicit WGS84. Non-GIS data yields empty features + foreign member, not geospatial conversion. External editors may strip carrier data. Original SVG not rendered or executed. No PDF/OCR/ASR semantic parser in v0.2. No native B27N/B27F/B27T or Demand pack integration. No automatic training upload.
+
+## ViRA v1 retained
+### Run (Node 22+)
 ```sh
 node test.mjs
 node test.mjs sample.svg
